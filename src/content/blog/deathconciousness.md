@@ -46,7 +46,7 @@ Anyways, the meaninglessness of it all is deafening. This movie, the album are t
 
 Okay, all that's pretty depressing but what can we do. We've got work tomorrow and the day after and soon we'll be god-forbid 30 entire years old. What. Then.
 
-I think I'm with Heidegger's idea on this one, not Antiochus. Jake had a whole life to pick something of his own and he never did. That's the scary part of the film for me, not the dying. But we're not Jake yet. We still get to pick.
+Jake had a whole life to pick something of his own and he never did. That's the scary part of the film for me, not the dying. But we're not Jake yet. We still get to pick.
 
 I'm just gonna leave this with a bunch of recommendations that I think anyone reading this should definitely check out.
 
