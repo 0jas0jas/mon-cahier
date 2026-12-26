@@ -42,7 +42,7 @@ Also, Heidegger went on to join the Nazi party and never properly apologised for
 
 Anyways, the meaninglessness of it all is deafening. This movie, the album are tired. They've been walking in a snowy forest for way too long with no end in sight. What IS left?
 
-<br>
+---
 
 Okay, all that's pretty depressing but what can we do. We've got work tomorrow and the day after and soon we'll be god-forbid 30 entire years old. What. Then.
 
