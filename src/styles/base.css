@@ -68,6 +68,34 @@
     @apply hidden;
   }
 
+  /* ===== Spoilers ===== */
+  /* Block spoilers: any <details> in a post except the remark-collapse
+     table of contents, which always follows h2#table-of-contents + p */
+  .prose details:not(h2#table-of-contents + p + details) {
+    @apply my-6 block cursor-auto select-text rounded border border-dashed border-skin-accent/50 px-4;
+  }
+  .prose details:not(h2#table-of-contents + p + details) > summary {
+    @apply -mx-4 cursor-pointer select-none px-4 py-2 font-semibold text-skin-accent marker:text-skin-accent hover:opacity-75;
+  }
+  .prose details:not(h2#table-of-contents + p + details)[open] > summary {
+    @apply border-b border-dashed border-skin-accent/50;
+  }
+
+  /* Inline spoilers: <span class="spoiler" tabindex="0">...</span> */
+  .prose .spoiler {
+    @apply focus-outline cursor-pointer rounded bg-skin-card/50 px-1 blur-[5px] transition-[filter] duration-200 box-decoration-clone;
+  }
+  .prose .spoiler:hover,
+  .prose .spoiler:focus,
+  .prose .spoiler:active {
+    @apply blur-none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .prose .spoiler {
+      @apply transition-none;
+    }
+  }
+
   /* ===== scrollbar ===== */
   html {
     overflow-y: scroll;
